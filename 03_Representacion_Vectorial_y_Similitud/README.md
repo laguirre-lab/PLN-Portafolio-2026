@@ -4,15 +4,19 @@
 
 ![Infografía de Representación vectorial y similitud](infografia.png)
 
-## Interpretación inicial
+## Interpretación de resultados
 
-Compara los valores fuera de la diagonal al incluir bigramas; el vocabulario cambia y también la geometría.
+Al utilizar unigramas, cada palabra se considera de manera individual, mientras que con los bigramas también se toman en cuenta combinaciones de dos palabras consecutivas.
 
-## Pendiente de revisión personal
+Esto modifica la dimensión de los vectores y puede cambiar los valores de la matriz de similitud entre los documentos.
 
-Incorpora los cuadernos de clase correspondientes y redacta tus observaciones sobre las salidas.
+## Observaciones personales
 
+Me parece interesante cómo podemos utilizar conceptos de álgebra lineal para comparar textos mediante vectores y productos internos.
 
+Una ventaja de los bigramas es que permiten considerar parcialmente el orden de las palabras. Sin embargo, al aumentar el tamaño del vocabulario, también puede aumentar el costo computacional.
+
+Esto muestra que la manera en que representamos matemáticamente un texto influye en cómo medimos su similitud con otros documentos.
 ## Cuadernos originales del curso
 
 - [01 one hot](01_one_hot.ipynb): Construcción del vocabulario y codificación one-hot.

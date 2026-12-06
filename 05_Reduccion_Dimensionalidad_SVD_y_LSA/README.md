@@ -4,13 +4,21 @@
 
 ![Infografía de Reducción dimensional: SVD y LSA](infografia.png)
 
-## Interpretación inicial
+## Interpretación de resultados
 
-El error disminuye al aumentar k. La gráfica proyecta cuatro documentos; las coordenadas pueden cambiar de signo sin modificar las distancias.
+En el experimento se observa que el error de reconstrucción disminuye conforme aumenta la cantidad de componentes utilizadas.
 
-## Pendiente de revisión personal
+Para k = 1 se obtuvo un error aproximado de 1.6176, mientras que para k = 2 disminuyó a 1.1106 y para k = 3 a 0.7853. Finalmente, al utilizar las cuatro componentes, el error fue prácticamente cero.
 
-Incorpora los cuadernos de clase correspondientes y redacta tus observaciones sobre las salidas.
+Esto muestra que podemos aproximar una matriz utilizando una cantidad menor de componentes, aunque se pierde parte de la información original.
+
+## Observaciones personales
+
+Este módulo me pareció interesante por su relación con el álgebra lineal, especialmente con la descomposición en valores singulares y la aproximación de matrices.
+
+Una ventaja de LSA es que permite representar documentos en espacios de menor dimensión y visualizar posibles relaciones entre ellos.
+
+Sin embargo, existe un equilibrio entre reducir la dimensión y conservar suficiente información del texto original.
 
 
 ## Cuadernos originales del curso

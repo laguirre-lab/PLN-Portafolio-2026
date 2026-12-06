@@ -4,14 +4,17 @@
 
 ![Infografía de Preprocesamiento y morfología](infografia.png)
 
-## Interpretación inicial
+## Interpretación de resultados
 
-La reducción manual de formas es una ilustración, no un lematizador general. La palabra no se conserva para distinguir negación.
+En el experimento se utilizaron dos oraciones relacionadas con gatos. Después de realizar el preprocesamiento, palabras como gatos y gato se representaron de la misma manera, al igual que comen y come, que se transformaron en comer.
 
-## Pendiente de revisión personal
+Sin embargo, se conservó la palabra "no", ya que eliminarla provocaría que ambas oraciones tuvieran la misma representación, a pesar de tener significados diferentes.
 
-Incorpora los cuadernos de clase correspondientes y redacta tus observaciones sobre las salidas.
+## Observaciones personales
 
+El preprocesamiento permite reducir la cantidad de palabras distintas dentro de un texto y facilita su representación matemática.
+
+Considero importante no eliminar palabras únicamente por su frecuencia, ya que algunas pueden cambiar completamente el significado de una oración. Además, la normalización manual utilizada en este ejemplo es útil para entender el procedimiento, pero no sustituye a un lematizador general.
 
 ## Cuadernos originales del curso
 

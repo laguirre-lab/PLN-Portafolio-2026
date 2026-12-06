@@ -4,13 +4,17 @@
 
 ![Infografía de Fundamentos de IA y PLN](infografia.png)
 
-## Interpretación inicial
+## Interpretación de resultados
 
-La cadena 101 se acepta porque tiene dos unos; 111 se rechaza. Prueba cadenas más largas y explica qué información conserva el estado.
+En el experimento se observa que las cadenas 101 y 1001 son aceptadas porque contienen una cantidad par de unos, mientras que la cadena 111 es rechazada porque contiene una cantidad impar.
 
-## Pendiente de revisión personal
+El estado del autómata cambia cada vez que aparece un uno y permanece igual cuando aparece un cero. Por lo tanto, no es necesario almacenar toda la cadena para determinar si cumple la condición.
 
-Incorpora los cuadernos de clase correspondientes y redacta tus observaciones sobre las salidas.
+## Observaciones personales
+
+Me parece interesante cómo podemos representar un problema mediante estados y transiciones sin necesidad de utilizar modelos complejos de inteligencia artificial.
+
+Esto también permite entender cómo funcionan algunos sistemas basados en reglas y expresiones regulares, aunque su capacidad para interpretar el lenguaje es limitada.
 
 
 ## Cuadernos originales del curso
